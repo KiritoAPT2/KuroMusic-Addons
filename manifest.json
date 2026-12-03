@@ -1,0 +1,60 @@
+{
+  "id": "com.kuromusic.addons",
+  "name": "KuroMusic Addons (FLAC / Hi-Res)",
+  "title": "KuroMusic Addons (FLAC / Hi-Res)",
+  "displayName": "KuroMusic Addons (FLAC / Hi-Res)",
+  "description": "Módulos comunitarios Lossless y Hi-Res para KuroMusic (sin servidor)",
+  "version": "1.0.0",
+  "checkValidLossless": 0,
+  "allowDownloads": 1,
+  "category:music": [
+    {
+      "id": "kuro-wiochord-lossless",
+      "name": "Wiochord Lossless",
+      "author": "WioJelt / KuroMusic",
+      "version": "1.0.0",
+      "code": 1,
+      "type": "MODULE",
+      "download": "modules/wiochord-lossless.js",
+      "trusted": false,
+      "tags": ["lossless", "flac", "hi-res"],
+      "labels": ["lossless", "flac", "hi-res"]
+    },
+    {
+      "id": "kuro-dial-monochrome",
+      "name": "Dial Monochrome FLAC",
+      "author": "WioJelt / KuroMusic",
+      "version": "1.0.0",
+      "code": 1,
+      "type": "MODULE",
+      "download": "modules/dial-monochrome.js",
+      "trusted": false,
+      "tags": ["lossless", "flac", "hi-res"],
+      "labels": ["lossless", "flac", "hi-res"]
+    },
+    {
+      "id": "kuro-pencarimusic",
+      "name": "PencariMusic Hi-Res 24-bit",
+      "author": "WioJelt / KuroMusic",
+      "version": "1.0.0",
+      "code": 1,
+      "type": "MODULE",
+      "download": "modules/pencarimusic.js",
+      "trusted": false,
+      "tags": ["lossless", "flac", "hi-res"],
+      "labels": ["lossless", "flac", "hi-res"]
+    },
+    {
+      "id": "kuro-archive-flac",
+      "name": "Internet Archive FLAC",
+      "author": "WioJelt / KuroMusic",
+      "version": "1.0.0",
+      "code": 1,
+      "type": "MODULE",
+      "download": "modules/archive-flac.js",
+      "trusted": false,
+      "tags": ["lossless", "flac", "hi-res"],
+      "labels": ["lossless", "flac", "hi-res"]
+    }
+  ]
+}
