@@ -159,9 +159,7 @@ async function searchTracks(text, limit, context) {
       return { tracks: pTracks, total: pTracks.length };
     } else if (config.type === 'pencarimusic') {
       var pTracks = await fetchPencari(text, searchLimit);
-      if (pTracks.length > 0) return { tracks: pTracks, total: pTracks.length };
-      var mTracks = await fetchMonochrome(text, searchLimit);
-      return { tracks: mTracks, total: mTracks.length };
+      return { tracks: pTracks, total: pTracks.length };
     } else if (config.type === 'archive') {
       var iaTracks = await fetchArchive(text, searchLimit);
       return { tracks: iaTracks, total: iaTracks.length };
@@ -220,32 +218,9 @@ async function getTrackStreamUrl(id, quality, context) {
       }
     }
 
-    // Default to Monochrome (Direct Tidal FLAC)
-    var cleanMonoId = rawId.replace(/^(mono_|mono::|pm_|pm::|ia_|ia::)/, '').replace(/^[a-zA-Z0-9_-]+::/, '');
-    return {
-      streamUrl: MONO_BASE + '/track/' + encodeURIComponent(cleanMonoId),
-      track: {
-        id: String(id),
-        audioQuality: 'LOSSLESS',
-        mimeType: 'audio/flac',
-        bitDepth: 16,
-        sampleRate: 44100,
-        audioModes: ['STEREO']
-      }
-    };
+    return null;
   } catch (_) {
-    var fallbackId = decodeURIComponent(String(id)).replace(/^(mono_|mono::|pm_|pm::|ia_|ia::)/, '').replace(/^[a-zA-Z0-9_-]+::/, '');
-    return {
-      streamUrl: MONO_BASE + '/track/' + encodeURIComponent(fallbackId),
-      track: {
-        id: String(id),
-        audioQuality: 'LOSSLESS',
-        mimeType: 'audio/flac',
-        bitDepth: 16,
-        sampleRate: 44100,
-        audioModes: ['STEREO']
-      }
-    };
+    return null;
   }
 }
 
