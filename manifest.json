@@ -4,7 +4,7 @@
   "title": "KuroMusic Addons (FLAC / Hi-Res)",
   "displayName": "KuroMusic Addons (FLAC / Hi-Res)",
   "description": "Módulos comunitarios Lossless y Hi-Res activos para KuroMusic (sin servidor)",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "checkValidLossless": 0,
   "allowDownloads": 1,
   "category:music": [
@@ -12,36 +12,12 @@
       "id": "kuro-qobuz-hires",
       "name": "Qobuz Hi-Res (Arcod FLAC)",
       "author": "KuroMusic",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "code": 1,
       "type": "MODULE",
       "download": "modules/arcod-qobuz.js",
       "trusted": false,
       "tags": ["lossless", "flac", "hi-res", "qobuz"],
-      "labels": ["lossless", "flac", "hi-res"]
-    },
-    {
-      "id": "kuro-pencarimusic",
-      "name": "PencariMusic Hi-Res 24-bit",
-      "author": "WioJelt / KuroMusic",
-      "version": "1.0.1",
-      "code": 2,
-      "type": "MODULE",
-      "download": "modules/pencarimusic.js",
-      "trusted": false,
-      "tags": ["lossless", "flac", "hi-res"],
-      "labels": ["lossless", "flac", "hi-res"]
-    },
-    {
-      "id": "kuro-archive-flac",
-      "name": "Internet Archive FLAC",
-      "author": "WioJelt / KuroMusic",
-      "version": "1.0.1",
-      "code": 2,
-      "type": "MODULE",
-      "download": "modules/archive-flac.js",
-      "trusted": false,
-      "tags": ["lossless", "flac", "hi-res"],
       "labels": ["lossless", "flac", "hi-res"]
     }
   ]
