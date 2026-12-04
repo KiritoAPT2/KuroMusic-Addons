@@ -15,7 +15,11 @@ async function json(url, timeoutMs) {
     opts.signal = AbortSignal.timeout(timeoutMs || 8000);
   }
   var response = await fetch(url, opts);
-  if (!response.ok) throw new Error('HTTP ' + response.status);
+  if (!response.ok) {
+    var error = new Error('HTTP ' + response.status);
+    error.status = response.status;
+    throw error;
+  }
   return await response.json();
 }
 
@@ -110,7 +114,9 @@ async function getTrackStreamUrl(id, quality, context) {
             }
           };
         }
-      } catch (_) {}
+      } catch (error) {
+        if (error && error.status === 429) return null;
+      }
     }
     return null;
   } catch (_) {

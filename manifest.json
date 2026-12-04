@@ -4,7 +4,7 @@
   "title": "KuroMusic Addons (FLAC / Hi-Res)",
   "displayName": "KuroMusic Addons (FLAC / Hi-Res)",
   "description": "Módulos comunitarios Lossless y Hi-Res activos para KuroMusic (sin servidor)",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "checkValidLossless": 1,
   "allowDownloads": 1,
   "category:music": [
@@ -12,7 +12,7 @@
       "id": "kuro-qobuz-hires",
       "name": "Qobuz Hi-Res (Arcod FLAC)",
       "author": "KuroMusic",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": 1,
       "type": "MODULE",
       "download": "modules/arcod-qobuz.js",
